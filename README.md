@@ -24,7 +24,7 @@ commit SHA with a `# vX.Y.Z` comment; every job declares minimal `permissions:`.
 | `race` | boolean | `true` | `go test -race` |
 | `gofmt` | boolean | `true` | fail on `gofmt -l .` output |
 | `lint` | string | `auto` | golangci-lint: `true`, `false`, or `auto` (only if `.golangci.yml`/`.yaml` exists) |
-| `golangci-lint-version` | string | `v2.13.2` | pinned linter release |
+| `golangci-lint-version` | string | `v2.16.0` | pinned linter release |
 | `configure-git` | boolean | `false` | throwaway git identity for suites that commit |
 | `timeout-minutes` | number | `15` | per test job |
 
